@@ -9,14 +9,14 @@
 
 ## 1. Introduction
 
-[Website](http://www.freertos.org/FreeRTOS-Plus/BSP_Solutions/Atmel/atmel_studio.html)
+Welcome to the subsystems wiki! This wiki contains documentation related to the subsystems development board.
 
 ## 2. Hardware
 
-- [Connecting Atmel-ICE to Arduino Due](https://github.com/UMSATS/Sandbox/wiki/Connecting-Atmel-ICE-to-Arduino-Due)
-- [Programming Arduino Due with USB](https://drive.google.com/drive/u/1/folders/0Bz3LfO7IcXDgZm1hQ2J1SklDTEE)
-- [Connecting CAN Transceiver to Arduino Due](https://github.com/UMSATS/Sandbox/wiki/Connecting-CAN-Transceiver-to-Arduino-Due)
-- [Programming the Subsystems Development Board](https://github.com/UMSATS/Sandbox/wiki/Connecting-(and-Programming)-to-the-Subsystems-Development-Board-with-Atmel-ICE)
-## 3. Software
+- [Connecting Atmel-ICE to Arduino Due](https://github.com/UMSATS/subsystems/wiki/Connecting-Atmel-ICE-to-Arduino-Due)
+- [Programming Arduino Due with USB](https://drive.google.com/file/d/1PcxX1nl2rbbEiiHH58t34QLKZMrxGdE0/view?usp=sharing)
+- [Connecting CAN Transceiver to Arduino Due](https://github.com/UMSATS/subsystems/wiki/Connecting-CAN-Transceiver-to-Arduino-Due)
+- [Programming the Subsystems Development Board](https://github.com/UMSATS/subsystems/wiki/Connecting-(and-Programming)-to-the-Subsystems-Development-Board-with-Atmel-ICE)
 
-[Task Create Link](https://github.com/UMSATS/Sandbox/blob/master/arduino_freertos_example/freertos_test/TimeDelayedTaskCreator.c)
+## 3. Software
+[FreeRTOS Atmel Studio](http://www.freertos.org/FreeRTOS-Plus/BSP_Solutions/Atmel/atmel_studio.html)
