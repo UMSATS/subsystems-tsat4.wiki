@@ -55,6 +55,13 @@ To receive test messages on that node, the "CAN_TrafficSnooper" example can be u
 
 Refer to the given examples for more details.
 
+## Additional CAN Bus
+In addition, the Due has a second CAN bus that can be used, with the Rx pin being the DAC0 pin, and the Tx pin being the D53 pin.
+
+![image](https://user-images.githubusercontent.com/24502666/52537050-a82ce600-2d27-11e9-854c-969284025ff1.png)
+
+In order to use it with the Arduino library, use the "Can1" object instead of "Can0" object.
+
 ## References:
 http://www.ti.com/lit/ds/symlink/sn65hvd231q.pdf
 https://www.boxelectronica.com/img/cms/due_1.png
