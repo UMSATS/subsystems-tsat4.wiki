@@ -22,7 +22,7 @@ Digikey Link: https://www.digikey.ca/product-detail/en/texas-instruments/SN65HVD
 | RS          | GND  |
 | Vref        | No connection  |
 
-At least 1 pair of CANH and CANL must have 120k Ohms across it. Ideally 2 pairs (but not more). This is done to prevent signal reflection.
+At least 1 pair of CANH and CANL must have 120 Ohms across it. Ideally 2 pairs (but not more). This is done to prevent signal reflection.
 
 For each CANH (i.e. for multiple tranceivers), connect them to each other (e.g. on a bus).
 
